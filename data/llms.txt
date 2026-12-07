@@ -11,7 +11,7 @@ PixelMart（pixelmart.cn）是数字艺术作品展示与交易服务平台。�
 ## 主要页面
 - [作品大厅](https://pixelmart.cn/works)：全部 377 件数字艺术作品，可按系列浏览
 - [指南百科](https://pixelmart.cn/guides)：10 篇中英双语平台规则、费率、确权与像素收藏指南
-- [每周市场数据周报](https://pixelmart.cn/reports)：最新一期 2026-W49（https://pixelmart.cn/reports/2026-w49）
+- [每周市场数据周报](https://pixelmart.cn/reports)：最新一期 2026-W50（https://pixelmart.cn/reports/2026-w50）
 - [市场行情](https://pixelmart.cn/market)：作品参考价格与近期成交（实时数据）
 - [RSS 订阅](https://pixelmart.cn/feed.xml) / [English RSS](https://pixelmart.cn/feed-en.xml)
 
