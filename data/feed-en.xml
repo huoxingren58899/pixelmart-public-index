@@ -6,12 +6,12 @@
     <atom:link href="https://pixelmart.cn/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>Official PixelMart updates: curated 1-of-1 digital art series, 6-language platform guides, and weekly public market snapshots.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:30:00 GMT</lastBuildDate>
     <item>
       <title>PixelMart Public Market Report (2026-W50)</title>
       <link>https://pixelmart.cn/reports/2026-w50?lang=en</link>
       <guid isPermaLink="true">https://pixelmart.cn/reports/2026-w50?lang=en</guid>
-      <pubDate>Tue, 08 Dec 2026 20:30:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 20:30:00 GMT</pubDate>
       <description>Weekly public snapshot of 12 active curated digital art series and live listings on PixelMart.</description>
     </item>
     <item>
@@ -26,21 +26,21 @@
       <link>https://pixelmart.cn/series/Pixel%20people</link>
       <guid isPermaLink="true">https://pixelmart.cn/series/Pixel%20people</guid>
       <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
-      <description>Pixel people features 98 1-of-1 artworks on PixelMart (20 currently listed).</description>
+      <description>Pixel people features 98 1-of-1 artworks on PixelMart (25 currently listed).</description>
     </item>
     <item>
       <title>Series: Fortnite Heroes (68 Verified Artworks)</title>
       <link>https://pixelmart.cn/series/Fortnite%20Heroes</link>
       <guid isPermaLink="true">https://pixelmart.cn/series/Fortnite%20Heroes</guid>
       <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
-      <description>Fortnite Heroes features 68 1-of-1 artworks on PixelMart (17 currently listed).</description>
+      <description>Fortnite Heroes features 68 1-of-1 artworks on PixelMart (13 currently listed).</description>
     </item>
     <item>
       <title>Series: Ashen Covenant (41 Verified Artworks)</title>
       <link>https://pixelmart.cn/series/Ashen%20Covenant</link>
       <guid isPermaLink="true">https://pixelmart.cn/series/Ashen%20Covenant</guid>
       <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
-      <description>Ashen Covenant features 41 1-of-1 artworks on PixelMart (12 currently listed).</description>
+      <description>Ashen Covenant features 41 1-of-1 artworks on PixelMart (10 currently listed).</description>
     </item>
     <item>
       <title>Series: Jarnhelm (37 Verified Artworks)</title>
@@ -54,14 +54,14 @@
       <link>https://pixelmart.cn/series/Fateforged</link>
       <guid isPermaLink="true">https://pixelmart.cn/series/Fateforged</guid>
       <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
-      <description>Fateforged features 37 1-of-1 artworks on PixelMart (6 currently listed).</description>
+      <description>Fateforged features 37 1-of-1 artworks on PixelMart (7 currently listed).</description>
     </item>
     <item>
-      <title>Series: Battle Axe (18 Verified Artworks)</title>
-      <link>https://pixelmart.cn/series/Battle%20Axe</link>
-      <guid isPermaLink="true">https://pixelmart.cn/series/Battle%20Axe</guid>
+      <title>Series: POCKET KNIGHTS (18 Verified Artworks)</title>
+      <link>https://pixelmart.cn/series/POCKET%20KNIGHTS</link>
+      <guid isPermaLink="true">https://pixelmart.cn/series/POCKET%20KNIGHTS</guid>
       <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
-      <description>Battle Axe features 18 1-of-1 artworks on PixelMart (5 currently listed).</description>
+      <description>POCKET KNIGHTS features 18 1-of-1 artworks on PixelMart (5 currently listed).</description>
     </item>
     <item>
       <title>Series: Round shield (22 Verified Artworks)</title>
@@ -71,11 +71,11 @@
       <description>Round shield features 22 1-of-1 artworks on PixelMart (4 currently listed).</description>
     </item>
     <item>
-      <title>Series: POCKET KNIGHTS (18 Verified Artworks)</title>
-      <link>https://pixelmart.cn/series/POCKET%20KNIGHTS</link>
-      <guid isPermaLink="true">https://pixelmart.cn/series/POCKET%20KNIGHTS</guid>
+      <title>Series: Battle Axe (18 Verified Artworks)</title>
+      <link>https://pixelmart.cn/series/Battle%20Axe</link>
+      <guid isPermaLink="true">https://pixelmart.cn/series/Battle%20Axe</guid>
       <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
-      <description>POCKET KNIGHTS features 18 1-of-1 artworks on PixelMart (4 currently listed).</description>
+      <description>Battle Axe features 18 1-of-1 artworks on PixelMart (4 currently listed).</description>
     </item>
   </channel>
 </rss>
