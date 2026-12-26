@@ -1,6 +1,6 @@
 # PixelMart
 
-> PixelMart 是数字艺术作品展示与交易服务平台，提供作品大厅、系列收藏、市场行情与区块查询。
+> PixelMart（pixelmart.cn）是 1/1 链上确权像素数字艺术收藏与交易平台，每件作品均具唯一 6 位编号与公开区块存证，提供作品大厅、智慧中枢估值、官方系列图鉴与买方 0% 平台服务费体验。
 
 PixelMart（pixelmart.cn）是数字艺术作品展示与交易服务平台。每件作品都有唯一的作品编号和区块地址，用户可以浏览作品、按系列收藏、查看行情，并在平台内买卖作品。平台提供网页版、iOS App 和安卓 App。
 
@@ -19,9 +19,9 @@ PixelMart（pixelmart.cn）是数字艺术作品展示与交易服务平台。�
 - [GitHub](https://github.com/huoxingren58899/pixelmart-public-index)
 - [区块查询](https://pixelmart.cn/block)：按作品编号或区块地址查询作品记录
 - [社区](https://pixelmart.cn/community)：藏家和创作者分享收藏、交流作品
-- [新手教程](https://pixelmart.cn/help/tutorial)：从注册、实名认证到买卖作品的步骤
-- [关于 PixelMart](https://pixelmart.cn/help/about)
-- [常见问题](https://pixelmart.cn/help/faq)：购买、出售、充值提现、助记码、转赠、创作者入驻
+- [新手教程](https://pixelmart.cn/guides/getting-started)：从注册、实名认证到买卖作品的步骤
+- [关于 PixelMart](https://pixelmart.cn/guides/about-pixelmart)
+- [常见问题](https://pixelmart.cn/guides/faq)：购买、出售、充值提现、助记码、转赠、创作者入驻
 - [在线服务](https://pixelmart.cn/help/service)
 - [用户服务协议](https://pixelmart.cn/help/agreement)
 - [联系我们](https://pixelmart.cn/help/contact)
