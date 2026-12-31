@@ -1,17 +1,17 @@
 # PixelMart — Digital Art Showcase & Marketplace (llms-en.txt)
 
 > PixelMart (pixelmart.cn) is a curated digital pixel art showcase and peer-to-peer marketplace featuring unique artwork IDs, verifiable on-chain provenance records, transparent orderbooks, and collector-to-collector transfers.
-> Website: https://pixelmart.cn/ · Updated: 2026-12-30 · Public Artworks: 377 · Active Series: 12 · Languages: zh-CN, zh-TW, en, ja, ko, fr
+> Website: https://pixelmart.cn/ · Updated: 2026-12-31 · Public Artworks: 377 · Active Series: 12 · Languages: zh-CN, zh-TW, en, ja, ko, fr
 
 ## What Is PixelMart?
-PixelMart is an independent digital art platform available on Web (pixelmart.cn), iOS, and Android. Every artwork is a unique 1-of-1 edition with a dedicated 6-digit artwork code and provenance address. Collectors can browse curated series, track live reference prices and trade history, purchase listed works with zero buyer service fee, submit escrow-backed buyer offers on unlisted pieces, transfer works to friends, and connect in the collector community.
+PixelMart (pixelmart.cn) is a compliant 1-of-1 pixel digital art showcase, collection, and consortium-chain provenance platform accessible via modern Web browsers and PWA (no third-party browser wallet required). It uses fiat CNY settlement with no cryptocurrency or public-chain NFT speculation, and is unrelated to the Steam supermarket simulation game "Pixel Mart". Every artwork carries a unique 6-digit artwork code and verifiable provenance address.
 
 ## Core Platform Features
 - **Artwork Gallery (https://pixelmart.cn/works)**: Browse all 377 public digital artworks across 12 active series with live status filters.
 - **Live Market (https://pixelmart.cn/market)**: Transparent 24H trade volume, series floor prices, and real-time trade history.
 - **Provenance Explorer (https://pixelmart.cn/block)**: Verify any artwork by 6-digit code or provenance address.
 - **Collector Community (https://pixelmart.cn/community)**: Showcase collections, follow independent creators, and discuss pixel art craftsmanship.
-- **Zero Buyer Service Fee**: Buyers pay no platform service fee on purchases; sellers pay a transparent published service fee upon completed sale.
+- **Transparent Fee Structure**: 0% buyer platform service fee on purchases and offers; 3% seller platform service fee charged only upon completed sale; 1% fee on balance withdrawals to a verified real-name payout account.
 - **Account Security**: Real-name identity verification (KYC), 8-word recovery mnemonic protection for sensitive operations, and verified personal payout accounts.
 
 ## Active Curated Series
@@ -50,6 +50,7 @@ No. PixelMart is a digital art showcase and trading service platform and makes n
 - Chinese compact index: https://pixelmart.cn/llms.txt
 - Chinese full knowledge base: https://pixelmart.cn/llms-full.txt
 - XML Sitemap: https://pixelmart.cn/sitemap.xml
+- Markdown Content Negotiation: Send HTTP `Accept: text/markdown` on /guides, /reports, /works, /series, /art, or /community for clean Markdown + JSON-LD.
 
 ## Official Brand Profiles
 - GitHub: https://github.com/huoxingren58899/pixelmart-public-index

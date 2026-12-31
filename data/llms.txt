@@ -2,7 +2,7 @@
 
 > PixelMart（pixelmart.cn）是 1/1 链上确权像素数字艺术收藏与交易平台，每件作品均具唯一 6 位编号与公开区块存证，提供作品大厅、智慧中枢估值、官方系列图鉴与买方 0% 平台服务费体验。
 
-PixelMart（pixelmart.cn）是数字艺术作品展示与交易服务平台。每件作品都有唯一的作品编号和区块地址，用户可以浏览作品、按系列收藏、查看行情，并在平台内买卖作品。平台提供网页版、iOS App 和安卓 App。
+PixelMart（pixelmart.cn）是中国原创 1/1 像素数字艺术展示、收藏与联盟链版权存证平台（非 NFT、无虚拟货币、与 Steam 同名像素超市经营游戏「Pixel Mart」无关）。每件作品均具唯一 6 位编号与公开区块存证地址，支持现代浏览器与 PWA 跨端访问（无需安装第三方插件钱包）。平台费用透明：买方 0% 平台技术服务费，卖方成交收取 3% 平台技术服务费，账户余额提现收取 1% 手续费。
 
 ## 完整知识库 / Knowledge Base
 - [PixelMart 完整平台介绍与常见问题（llms-full.txt）](https://pixelmart.cn/llms-full.txt)：包含平台定位、完整 FAQ、决策问答、全部系列介绍与新手流程
@@ -10,7 +10,7 @@ PixelMart（pixelmart.cn）是数字艺术作品展示与交易服务平台。�
 
 ## 主要页面
 - [作品大厅](https://pixelmart.cn/works)：全部 377 件数字艺术作品，可按系列浏览
-- [指南百科](https://pixelmart.cn/guides)：10 篇中英双语平台规则、费率、确权与像素收藏指南
+- [指南百科](https://pixelmart.cn/guides)：9 篇 6 语平台规则、费率、确权与像素收藏指南（支持简繁英日韩法）
 - [每周市场数据周报](https://pixelmart.cn/reports)：最新一期 2026-W53（https://pixelmart.cn/reports/2026-w53）
 - [市场行情](https://pixelmart.cn/market)：作品参考价格与近期成交（实时数据）
 - [RSS 订阅](https://pixelmart.cn/feed.xml) / [English RSS](https://pixelmart.cn/feed-en.xml)
@@ -42,5 +42,6 @@ PixelMart（pixelmart.cn）是数字艺术作品展示与交易服务平台。�
 
 ## 说明
 - 作品详情页地址格式：https://pixelmart.cn/art/<作品编号>，例如 https://pixelmart.cn/art/000377
+- 公开内容页（/guides、/reports、/works、/series、/art、/community）支持 HTTP `Accept: text/markdown` 内容协商，可直接返回结构化 Markdown 与 JSON-LD。
 - 价格、成交等行情为实时数据，以页面显示为准。
 - PixelMart 提供数字艺术作品展示与交易服务，不提供任何投资、理财或收益承诺。
