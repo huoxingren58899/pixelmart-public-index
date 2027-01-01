@@ -1,7 +1,7 @@
 # PixelMart — Digital Art Showcase & Marketplace (llms-en.txt)
 
 > PixelMart (pixelmart.cn) is a curated digital pixel art showcase and peer-to-peer marketplace featuring unique artwork IDs, verifiable on-chain provenance records, transparent orderbooks, and collector-to-collector transfers.
-> Website: https://pixelmart.cn/ · Updated: 2026-12-31 · Public Artworks: 377 · Active Series: 12 · Languages: zh-CN, zh-TW, en, ja, ko, fr
+> Website: https://pixelmart.cn/ · Updated: 2027-01-01 · Public Artworks: 377 · Active Series: 12 · Languages: zh-CN, zh-TW, en, ja, ko, fr
 
 ## What Is PixelMart?
 PixelMart (pixelmart.cn) is a compliant 1-of-1 pixel digital art showcase, collection, and consortium-chain provenance platform accessible via modern Web browsers and PWA (no third-party browser wallet required). It uses fiat CNY settlement with no cryptocurrency or public-chain NFT speculation, and is unrelated to the Steam supermarket simulation game "Pixel Mart". Every artwork carries a unique 6-digit artwork code and verifiable provenance address.
