@@ -1,13 +1,13 @@
 # PixelMart — Digital Art Showcase & Marketplace (llms-en.txt)
 
 > PixelMart (pixelmart.cn) is a curated digital pixel art showcase and peer-to-peer marketplace featuring unique artwork IDs, verifiable on-chain provenance records, transparent orderbooks, and collector-to-collector transfers.
-> Website: https://pixelmart.cn/ · Updated: 2027-01-01 · Public Artworks: 377 · Active Series: 12 · Languages: zh-CN, zh-TW, en, ja, ko, fr
+> Website: https://pixelmart.cn/ · Updated: 2027-01-02 · Public Artworks: 381 · Active Series: 13 · Languages: zh-CN, zh-TW, en, ja, ko, fr
 
 ## What Is PixelMart?
 PixelMart (pixelmart.cn) is a compliant 1-of-1 pixel digital art showcase, collection, and consortium-chain provenance platform accessible via modern Web browsers and PWA (no third-party browser wallet required). It uses fiat CNY settlement with no cryptocurrency or public-chain NFT speculation, and is unrelated to the Steam supermarket simulation game "Pixel Mart". Every artwork carries a unique 6-digit artwork code and verifiable provenance address.
 
 ## Core Platform Features
-- **Artwork Gallery (https://pixelmart.cn/works)**: Browse all 377 public digital artworks across 12 active series with live status filters.
+- **Artwork Gallery (https://pixelmart.cn/works)**: Browse all 381 public digital artworks across 13 active series with live status filters.
 - **Live Market (https://pixelmart.cn/market)**: Transparent 24H trade volume, series floor prices, and real-time trade history.
 - **Provenance Explorer (https://pixelmart.cn/block)**: Verify any artwork by 6-digit code or provenance address.
 - **Collector Community (https://pixelmart.cn/community)**: Showcase collections, follow independent creators, and discuss pixel art craftsmanship.
@@ -27,6 +27,7 @@ PixelMart (pixelmart.cn) is a compliant 1-of-1 pixel digital art showcase, colle
 - **POCKET KNIGHTS** (18 artworks) — https://pixelmart.cn/series/POCKET%20KNIGHTS — 一个将中世纪骑士精神与Q版角色美学相结合的风格化3D角色系列。 系列以标志性的头盔造型、厚实的盔甲结构和小巧可爱的身体比例为核心，塑造出一群兼具勇气、守护感与个性魅力的迷你骑士。通过细腻的材质表现、…
 - **Bonecleaver** (16 artworks) — https://pixelmart.cn/series/Bonecleaver — 传说中，这把锤子由蛮荒时代的战神“古拉格·血誓”所打造，用敌人的脊骨打底，以部落铁匠的诅咒铁水锻造而成。只有在流血与怒火中，它才会觉醒真正力量。凡是挥动它的人，必须以鲜血为誓，不死不休。
 - **自然自在** (1 artworks) — https://pixelmart.cn/series/%E8%87%AA%E7%84%B6%E8%87%AA%E5%9C%A8 — 走在乡间的小路上 暮归的老牛是我同伴 蓝天配朵夕阳在胸膛 缤纷的云彩是晚霞的衣裳 ……
+- **夜巡十二灵** (4 artworks) — https://pixelmart.cn/series/%E5%A4%9C%E5%B7%A1%E5%8D%81%E4%BA%8C%E7%81%B5 — 《夜巡十二灵》把鼠牛虎兔龙蛇马羊猴鸡狗猪做成12只卡通生灵：每只都有自己的动作、脾气、专属配饰和专属背景色，招财、丰收、为王、望月、戏珠、纳福，寓意各不相同。角色造型、配饰与动作，再以手绘墨线描边定…
 
 ## Frequently Asked Questions
 ### How can I buy an artwork on PixelMart?

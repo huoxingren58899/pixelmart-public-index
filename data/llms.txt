@@ -9,7 +9,7 @@ PixelMart（pixelmart.cn）是中国原创 1/1 像素数字艺术展示、收藏
 - [PixelMart English Knowledge Base (llms-en.txt)](https://pixelmart.cn/llms-en.txt): English platform overview, curated pixel art series catalog, transparent trading rules, and FAQs
 
 ## 主要页面
-- [作品大厅](https://pixelmart.cn/works)：全部 377 件数字艺术作品，可按系列浏览
+- [作品大厅](https://pixelmart.cn/works)：全部 381 件数字艺术作品，可按系列浏览
 - [指南百科](https://pixelmart.cn/guides)：9 篇 6 语平台规则、费率、确权与像素收藏指南（支持简繁英日韩法）
 - [每周市场数据周报](https://pixelmart.cn/reports)：最新一期 2026-W53（https://pixelmart.cn/reports/2026-w53）
 - [市场行情](https://pixelmart.cn/market)：作品参考价格与近期成交（实时数据）
@@ -39,6 +39,7 @@ PixelMart（pixelmart.cn）是中国原创 1/1 像素数字艺术展示、收藏
 - [POCKET KNIGHTS](https://pixelmart.cn/series/POCKET%20KNIGHTS)：一个将中世纪骑士精神与Q版角色美学相结合的风格化3D角色系列。 系列以标志性的头盔造型、厚实的盔甲结构和小巧可爱的身体比例为核心，塑造出一群兼具勇气、守护感与…
 - [Bonecleaver](https://pixelmart.cn/series/Bonecleaver)：传说中，这把锤子由蛮荒时代的战神“古拉格·血誓”所打造，用敌人的脊骨打底，以部落铁匠的诅咒铁水锻造而成。只有在流血与怒火中，它才会觉醒真正力量。凡是挥动它的人…
 - [自然自在](https://pixelmart.cn/series/%E8%87%AA%E7%84%B6%E8%87%AA%E5%9C%A8)：走在乡间的小路上 暮归的老牛是我同伴 蓝天配朵夕阳在胸膛 缤纷的云彩是晚霞的衣裳 ……
+- [夜巡十二灵](https://pixelmart.cn/series/%E5%A4%9C%E5%B7%A1%E5%8D%81%E4%BA%8C%E7%81%B5)：《夜巡十二灵》把鼠牛虎兔龙蛇马羊猴鸡狗猪做成12只卡通生灵：每只都有自己的动作、脾气、专属配饰和专属背景色，招财、丰收、为王、望月、戏珠、纳福，寓意各不相同。…
 
 ## 说明
 - 作品详情页地址格式：https://pixelmart.cn/art/<作品编号>，例如 https://pixelmart.cn/art/000377
